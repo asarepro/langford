@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="latest and modern cloths for all">
+    <meta name="Author" content="[name]">
+    <link rel="stylesheet" href="styles/fashion.css">
+    <script src="scripts/index.js" defer></script>
+    <title>Fashion for All 🫡</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="top-media">
+                <a href="http://"><img src="images/whatsapp.png" alt="whatsapp"></a>
+                <a href="http://"><img src="images/youtube.png" alt="youtube"></a>
+                <a href="http://" class="sm"><img src="images/whatsapp.png" alt="tiktok"></a>
+                <a href="http://" class="sm"><img src="images/youtube.png" alt="instagram"></a>
+
+                <!-- <span class="account">...</span> -->
+            </div>
+            <div class="ellpses">
+                <div class="rounded">Langford's<br>Fashion Beyond</div>
+            </div>
+
+            <div class="contact">
+                <a href="tel:+233 55 09 67 56 75">0246816041</a>
+                <span class="account"><a href="">Amazing Cloths</a></span>
+            </div>
+
+            <div class="nav-links">
+                <div class="large-links">
+                    <nav>
+                        <ul id="menu">
+                            <li><a href="fashion.html" class="active">Home</a></li>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Our Shop</a></li>
+                            <li><a href="#">Cosmetics</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="small-links" onclick="humburger()">&#9776</div>
+                
+            </div>
+        </div>
+    </header>
+    <main>
+        <section>
+            <div class="sect-1">
+                <div class="sect-1-con">
+                    <h1>men's <br> Collection</h1>
+                    <p>From T-shirts, jeans jackets shirts, watches and boys sunglasses <br> <a href="#">Shop Now</a></p>
+                </div>
+            </div>
+            <div class="bottom">
+                <div class="box1">
+                    <span class="text-head">FREE SHIPPING</span>
+                    <p>Free shipping from all US <br>oder or order above $200</p>
+                </div>
+                <div class="box2">
+                    <span class="text-head">30 Days Returns</span>
+                    <p>Simply return it within <br>30 days for an exchange</p>
+                </div>
+                <div class="box3">
+                    <span class="text-head">100% Payment Secure</span>
+                    <p>Simply return it within <br>30 days for an exchange</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="sect-2">
+            <h2 class="text-center">
+                Our Products
+            </h2>
+            <div class="container-fluid">
+                
+                <div id="carouselPeek" class="carousel slide" data-bs-ends="stop"
+                    style="--bs-carousel-items-peek: 3rem; --bs-carousel-items-gap: 1rem;">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <!-- <h5 class="mb-0">Peek the neighbors</h5> -->
+                        <div>
+                            <button class="btn-icon btn-sm btn1" type="button" data-bs-target="#carouselPeek" data-bs-slide="prev"
+                                style="--bs-carousel-control-icon-width: 1rem;">
+                                <span class="carousel-icon-prev" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="btn-icon btn-sm btn2" type="button" data-bs-target="#carouselPeek" data-bs-slide="next"
+                                style="--bs-carousel-control-icon-width: 1rem;">
+                                <span class="carousel-icon-next" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="carousel-inner inner">
+                        <div class="carousel-item active"><img src="images/courses-3.jpg" class="d-block w-100 rounded-5" alt="..."></div>
+                        <div class="carousel-item"><img src="images/courses-3.jpg" class="d-block w-100 rounded-5" alt="..."></div>
+                        <div class="carousel-item"><img src="images/fashion112.jpg" class="d-block w-100 rounded-5" alt="..."></div>
+                        <div class="carousel-item"><img src="images/Jollof.jpg" class="d-block w-100 rounded-5" alt="..."></div>
+                        <div class="carousel-item"><img src="images/fashion4.jpg" class="d-block w-100 rounded-5" alt="..."></div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="products">
+                <div class="cloths">
+                    <h3>Cloths</h3>
+
+                    <div id="carouselExampleInterval" class="carousel slide" data-bs-autoplay="true">
+                        <div class="carousel-inner rounded-5">
+                            <div class="carousel-item active cloth1" data-bs-interval="2000">
+                                <img src="images/fashion1.jpg" class="d-block w-100" alt="...">
+                                <p class="text-center">
+                                    Dark Spots cream <br>
+                                    GHC 40
+                                </p>
+                            </div>
+                            <div class="carousel-item cloth2" data-bs-interval="4000">
+                                <img src="images/fashion112.jpg" class="d-block w-100" alt="...">
+                                <p class="text-center">
+                                    Dark Spots cream <br>
+                                    GHC 40
+                                </p>
+                            </div>
+                            <div class="carousel-item cloth3" data-bs-interval="5000">
+                                <img src="images/fashion11.jpg" class="d-block w-100" alt="...">
+                                <p class="text-center">
+                                    Dark Spots cream <br>
+                                    GHC 40
+                                </p>
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="0" class="active"
+                                    aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="1"
+                                    aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="2"
+                                    aria-label="Slide 3"></button>
+                            </div>
+                            <button class="btn-icon btn-sm carousel-control-play-pause" type="button"
+                                data-bs-target="#carouselExampleInterval" aria-label="Pause" data-bs-pause-label="Pause"
+                                data-bs-play-label="Play">
+                                <span class="carousel-icon-pause" aria-hidden="true"></span>
+                                <span class="carousel-icon-play" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cosmetics">
+                    <h3>Cosmetics</h3>
+
+                    <div id="carouselExampleInterval" class="carousel slide" data-bs-autoplay="true">
+                        <div class="carousel-inner rounded-5">
+                            <div class="carousel-item active item1" data-bs-interval="2000">
+                                <img src="images/fashion1.jpg" class="d-block w-100" alt="...">
+                                <p class="text-center">
+                                    Dark Spots cream <br>
+                                    GHC 40
+                                </p>
+                            </div>
+                            <div class="carousel-item item2" data-bs-interval="4000">
+                                <img src="images/fashion112.jpg" class="d-block w-100" alt="...">
+                                <p class="text-center">
+                                    Olay Dark spot Correcting Lotion<br>
+                                    GHC 40
+                                </p>
+                            </div>
+                            <div class="carousel-item item3" data-bs-interval="5000">
+                                <img src="images/fashion11.jpg" class="d-block w-100" alt="...">
+                                <p class="text-center">
+                                    Palmer Skin Success <br>
+                                    GHC 40
+                                </p>
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="0" class="active"
+                                    aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="1"
+                                    aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="2"
+                                    aria-label="Slide 3"></button>
+                            </div>
+                            <button class="btn-icon btn-sm carousel-control-play-pause" type="button"
+                                data-bs-target="#carouselExampleInterval" aria-label="Pause" data-bs-pause-label="Pause"
+                                data-bs-play-label="Play">
+                                <span class="carousel-icon-pause" aria-hidden="true"></span>
+                                <span class="carousel-icon-play" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="devices">
+                <div class="watch">
+                
+                    <div id="carouselVariable" class="carousel carousel-auto slide" data-bs-ends="stop"
+                        style="--bs-carousel-items-gap: 1rem;">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <!-- <h5 class="mb-0">Mixed widths</h5> -->
+                            <div>
+                                <!-- <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselVariable" data-bs-slide="prev"
+                                    style="--bs-carousel-control-icon-width: 1rem;">
+                                    <span class="carousel-icon-prev" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Previous</span>
+                                </button>
+                                <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselVariable" data-bs-slide="next"
+                                    style="--bs-carousel-control-icon-width: 1rem;">
+                                    <span class="carousel-icon-next" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Next</span>
+                                </button> -->
+                            </div>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active watch1" style="width: 190px;">
+                                <img src="images/wp4820421.jpg" class="d-block w-100 rounded-5" alt="...">
+                                <p>
+                                    knknknknkkn
+                                </p>
+                            </div>
+                            <div class="carousel-item watch1" style="width: 230px;">
+                                <img src="images/wp3151338.jpg" class="d-block w-100 rounded-5" alt="...">
+                                <p>lllllllllllll</p>
+                            </div>
+                            <div class="carousel-item watch1" style="width: 230px;">
+                                <img src="images/fashion6.jpg" class="d-block w-100 rounded-5" alt="...">
+                                <p>
+                                    llllllllll
+                                </p>
+                            </div>
+                            <div class="carousel-item watch1" style="width: 230px;">
+                                <img src="images/fashion.jpg" class="d-block w-100 rounded-5" alt="...">
+                                <p>
+                                    lllllllllllll
+                                </p>
+                            </div>
+                            <div class="carousel-item watch1" style="width: 230px;">
+                                <img src="images/fashion4.jpg" class="d-block w-100 rounded-5" alt="...">
+                                <p>
+                                    lllllllllllll
+                                </p>
+                            </div>
+                            <div class="carousel-item watch1" style="width: 230px;">
+                                <img src="images/fashion2.jpg" class="d-block w-100 rounded-5" alt="...">
+                                <p>
+                                    lllllllllllll
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="eletronics">
+
+                    <div id="carouselVariable" class="carousel carousel-auto slide" data-bs-ends="stop"
+                        style="--bs-carousel-items-gap: 1rem;">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <!-- <h5 class="mb-0">Mixed widths</h5> -->
+                            <div>
+                                <!-- <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselVariable" data-bs-slide="prev"
+                                                        style="--bs-carousel-control-icon-width: 1rem;">
+                                                        <span class="carousel-icon-prev" aria-hidden="true"></span>
+                                                        <span class="visually-hidden">Previous</span>
+                                                    </button>
+                                                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselVariable" data-bs-slide="next"
+                                                        style="--bs-carousel-control-icon-width: 1rem;">
+                                                        <span class="carousel-icon-next" aria-hidden="true"></span>
+                                                        <span class="visually-hidden">Next</span>
+                                                    </button> -->
+                            </div>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active watch1" style="width: 190px;">
+                                <img src="images/wp4820421.jpg" class="d-block w-100 rounded-5" alt="...">
+                                <p>
+                                    knknknknkkn
+                                </p>
+                            </div>
+                            <div class="carousel-item watch1" style="width: 230px;">
+                                <img src="images/wp3151338.jpg" class="d-block w-100 rounded-5" alt="...">
+                                <p>lllllllllllll</p>
+                            </div>
+                            <div class="carousel-item watch1" style="width: 230px;">
+                                <img src="images/fashion6.jpg" class="d-block w-100 rounded-5" alt="...">
+                                <p>
+                                    llllllllll
+                                </p>
+                            </div>
+                            <div class="carousel-item watch1" style="width: 230px;">
+                                <img src="images/fashion.jpg" class="d-block w-100 rounded-5" alt="...">
+                                <p>
+                                    lllllllllllll
+                                </p>
+                            </div>
+                            <div class="carousel-item watch1" style="width: 230px;">
+                                <img src="images/fashion4.jpg" class="d-block w-100 rounded-5" alt="...">
+                                <p>
+                                    lllllllllllll
+                                </p>
+                            </div>
+                            <div class="carousel-item watch1" style="width: 230px;">
+                                <img src="images/fashion2.jpg" class="d-block w-100 rounded-5" alt="...">
+                                <p>
+                                    lllllllllllll
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+
+            </div>
+
+         
+        </section>
+
+
+        <section>
+            <h4 class="text-center">About Us</h4>
+            <div class="about-us">
+                <div class="delivery">
+                    <figure>
+                        <img src="images/uwp4347433.jpeg" alt="">
+                        <figcaption>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius voluptatibus, recusandae numquam ab enim error ea repellendus! Illo alias nesciunt illum mollitia. Soluta vitae velit quisquam itaque commodi at delectus.
+                        </figcaption>
+                    </figure>
+
+                </div>
+
+                <div class="pd">
+                    <figure>
+                        <img src="images/uwp4347433.jpeg" alt="">
+                        <figcaption>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim repellat quas voluptatum blanditiis nisi aperiam nemo natus consequuntur, aspernatur nam rem voluptates sit quos doloremque, soluta voluptatem maiores
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="durable">
+                    <figure>
+                        <img src="images/uwp4347433.jpeg" alt="">
+                        <figcaption>
+                            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repudiandae minima libero similique unde. Accusamus at voluptates incidunt error dolor, perspiciatis porro nostrum ex est voluptas illo cupiditate impedi.
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 |  All Right Reserved </p>
+        <div class="social">
+            <ul>
+                <li><a href="#"><img src="images/facebook.svg" alt="facebook icon"></a></li>
+                <li><a href="#"><img src="images/tiktok.svg" alt="tiktok icon"></a></li>
+                <li><a href="#"><img src="images/youtube.png" alt="youtube icon"></a></li>
+                <li><a href="#"><img src="images/whatsapp.png" alt="whatsapp icon"></a></li>
+            </ul>
+        </div>
+
+    </footer>
+    
+    <!-- <script>
+        let menu = document.getElementById('menu');
+        menu.style.maxHeight = '0px';
+
+        function humburger(){
+            if(menu.style.maxHeight == '0px'){
+                menu.style.maxHeight = '350px';
+            }
+
+            else{
+                menu.style.maxHeight = '0px';
+            }
+        }
+
+    </script> -->
+</body>
+</html>

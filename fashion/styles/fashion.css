@@ -1,0 +1,727 @@
+:root{
+    --primary-color: brown;
+    --secondary: orange;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 100%;
+}
+
+body{
+    font-size: 100%;
+    background-color: rgb(228, 227, 227);
+    color: black;
+}
+
+.header--container{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+
+.top-media{
+    background-color: brown;
+    color: white;
+    margin: 10px 0 0 0;
+}
+
+.top-media > a img{
+    width: 3%;
+    height: 100%;
+    margin: 5px;
+}
+
+.account{
+    float: right;
+    margin: 0 1.4rem 0 0;
+}
+
+
+.account a:hover{
+    color: white;
+}
+
+/* ellpses ==========================*/
+.ellpses{
+    background-color: white;
+    width: 100%;
+    height: auto;
+}
+
+.ellpses > .rounded{
+    top: -15px;
+    position: relative;
+    margin: auto;
+    width: 50%;
+    height: 2rem;
+    background-color: white;
+    color: black;
+    font-size: 1.7rem;
+    letter-spacing: 2px;
+    text-align: center;
+    border-top-right-radius: 50px;
+    border-top-left-radius: 70px;
+    padding: 5px;
+}
+/* =========================================== */
+.contact{
+    background-color: white;
+    padding: 5px 0;
+}
+
+
+.contact a:link{
+    display: inline-block;
+    margin: 0 0 0 7px;
+    background-color: orange;
+    padding: 5px 17px;
+    text-decoration:none;
+    transition: ease-in .5s;
+}
+
+.contact a:link:hover{
+    background-color: brown;
+    color: white;
+    border-radius: 2px;
+}
+
+/* LINKS=============== */
+.nav-links{
+    width:100%;
+    height: 2.5rem;
+    display: grid;
+    grid-template-columns: 1fr 0fr;
+    padding: 5px 0 0 0;
+    border: 1px solid black;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+nav ul > li{
+    list-style: none;
+    font-size: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+ul li a{
+    color: white;
+}
+
+nav ul > li a:link{
+    text-decoration: none;
+    color: rgb(110, 56, 56);
+    transition: ease-in-out .7s;
+}
+
+nav ul > li a:link:hover{
+    color: rgb(50, 29, 29);
+    background-color: darkorange;
+    padding: 0 .3rem;
+}
+
+/* =============== */
+
+.small-links{
+    display: none;
+}
+/* ============================ */
+
+.sect-1-con{
+    position: relative;
+    background-image: url("../images/fashion.jpg");
+    background-size: cover;
+    background-position: 10% 50%;
+    background-repeat: no-repeat;
+    width: 100%;
+    background-repeat: no-repeat;
+    height: 24rem;
+    /* background-color: rgb(74, 83, 83); */
+}
+
+.sect-1-con > h1{
+    -webkit-text-stroke: 1px white;
+    font-size: 2.7rem;
+    color: transparent;
+    position: absolute;
+    top: 34%;
+    left: 10%;
+    letter-spacing: .3rem;
+}
+
+.sect-1-con > p{
+    background-color: rgba(26, 17, 17, 0.8);
+    width: 50%;
+    position: relative;
+    top: 65%;
+    left: 10%;
+    font-size: 1rem;
+    color: white;
+    padding: 20px 3px 0 5px;
+    border-radius: 7px;
+}
+
+.sect-1-con > p > a:link{
+    color: white;
+    display: inline-block;
+    padding: 7px 12px;
+    background-color: wheat;
+    color: black;
+    text-decoration:none;
+    margin: 15px 0 0 0;
+    border-radius: 2px;
+    transition: ease-in-out .7s;
+}
+
+.sect-1-con > p > a:link:hover{
+    background-color: orange;
+    color: brown;
+}
+
+.bottom{
+    display: flex;
+    /* flex-flow: row wrap; */
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    color: black;
+    border: 1px solid black;
+    padding: 20px;
+    margin: 30px 0 70px 0;
+}
+
+.bottom > .box1{
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    border-right: 1px solid black;
+    padding: 10px;
+}
+
+.text-head{
+    font-weight: 700;
+    margin-bottom: 4px;
+    display: inline-block;
+}
+
+.text-head::after{
+    content: '';
+    display: block;
+    height: .1rem;
+    width: 0%;
+    /* background-color: aqua; */
+    transition: ease-in-out.5s;
+    margin: auto;
+}
+
+.box1:hover .text-head::after {
+    width: 100%;
+    background-color: brown;
+}
+
+.box2:hover .text-head::after {
+    width: 100%;
+    background-color: brown;
+}
+
+.box3:hover .text-head::after {
+    width: 100%;
+    background-color: brown;
+}
+
+.bottom p{
+    font-size: .9rem ;
+    /* background-color: black; */
+}
+
+.bottom > .box2{
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    border-right: 1px solid black;
+    padding: 10px;
+}
+.bottom > .box3{
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    padding: 10px;
+}
+
+.sect-2{
+    padding:0 10px;
+}
+
+.container-fluid{
+    position: relative;
+    background-color: brown;
+    width: 100%;
+    height: auto; 
+    margin:  0  0 90px 0;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.btn-icon{
+    background-color: brown;
+    color:white;
+}
+
+.btn1{
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translate(-505,-50%);
+    padding: 10px;
+    /* display: none; */
+}
+
+.btn2{
+    /* display: none; */
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translate(-505, -50%);
+    padding: 10px;
+}
+
+.carousel-item img{
+    width: 100%;
+    object-fit: cover;
+    height: 300px;
+}
+
+h2{
+    font-size: 2rem;
+    color: black;
+    margin-bottom: 23px;
+}
+
+h3{
+    text-align: center;
+    margin: 7px;
+    color: white;
+    font-size: 1.4rem;
+}
+
+.products{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 30px;
+    padding: 25px;
+    background-color: brown;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    width: 100%;
+    /* margin: 70px auto; */
+    height: auto;
+    overflow: hidden;
+}
+
+.cloths{
+    position: relative;
+    /* border: 1px solid black; */
+    width: 100%;
+    height: 100%;
+}
+
+/* ============================= */
+.carousel-control-play-pause{
+    display: none;
+}
+
+.carousel-indicators{
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color: white;
+    color: brown;
+    border-radius: 10px;
+    padding: 5px 20px;
+}
+
+.cloth1 {
+    padding: 6px;
+}
+
+.cloth1 p {
+    padding: 10px;
+    background-color: aliceblue;
+}
+
+.cloth1 img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.cloth2 {
+    padding: 6px;
+}
+
+.cloth2 p {
+    padding: 10px;
+    background-color: aliceblue;
+}
+
+.cloth2 img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.cloth3 {
+    padding: 6px;
+}
+
+.cloth3 p {
+    padding: 10px;
+    background-color: aliceblue;
+}
+
+.cloth3 img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* ===================== */
+
+.cosmetics{
+    /* /* border: 1px solid black; / */
+    width: 100%;
+    height: auto;
+}
+
+/* ====================================== */
+
+/* .item1{
+    /* padding: 6px; */
+    /* border-radius: 10px; */
+/* } */
+
+.item1 p{
+    padding: 10px;
+    background-color: aliceblue;
+   
+}
+
+.item1 img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.item2 {
+    padding: 6px;
+}
+
+.item2 p {
+    padding: 10px;
+    background-color: aliceblue;
+}
+
+.item2 img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.item3 {
+    padding: 6px;
+}
+
+.item3 p {
+    padding: 10px;
+    background-color: aliceblue;
+    /* border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px; */
+}
+
+.item3 img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* ==================================== */
+
+.devices{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 14px;
+    justify-content: space-around;
+    padding: 10px;
+    justify-content: space-around;
+    background-color: brown;
+    width: 100%;
+    height: auto;
+    margin-bottom: 70px;
+}
+
+
+.watch{
+    /* border: 1px solid black; */
+    background-color: azure;
+    width: 100%;
+    padding: 12px;
+    height: auto;
+    overflow-x: hidden;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.watch1{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.watch1 img{
+    width: 100%;
+    height: 200px;
+    border-radius: 0px;
+}
+
+.watch1 p{
+    text-align: center;
+    background-color: rgb(223, 228, 233);
+    padding: 20px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.eletronics{
+    /* border: 1px solid black; */
+    background-color: rgb(220, 172, 108);
+    overflow: hidden;
+    padding: 8px;
+    height: auto;
+    border-radius: 10px;
+}
+
+h4{
+    font-size: 2rem;
+    margin-bottom: 9px;
+}
+
+
+.about-us{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: space-between;
+    column-gap: 18px;
+    padding: 30px;
+    margin-bottom: 70px;
+}
+
+.delivery{
+    border: 1px solid black;
+    height: auto;
+    width: 100%;
+    margin: auto;
+    transition: .5s ease-in-out;
+}
+
+.delivery:hover{
+    background-color: brown;
+    color: white;
+    width: 98%;
+    border-radius: 10px;
+}
+
+.delivery figure img{
+    display: block;
+    width: 50%;
+    margin: 25px auto;
+}
+
+.delivery figcaption{
+    text-align: center;
+    padding: 17px;
+}
+
+.pd{
+    border: 1px solid black;
+    height: auto;
+    width: 100%;
+    margin: auto;
+    transition: .5s ease-in-out;
+}
+
+.pd:hover {
+    background-color: brown;
+    color: white;
+    width: 98%;
+    border-radius: 10px;
+}
+
+.pd figure img {
+    display: block;
+    width: 50%;
+    margin: 25px auto;
+}
+
+.pd figcaption {
+    text-align: center;
+    padding: 17px;
+}
+
+.durable{
+    border: 1px solid black;
+    height: auto;
+    width: 100%;
+    margin: auto;
+    transition: .5s ease-in-out;
+}
+
+.durable:hover {
+    background-color: brown;
+    color: white;
+    width: 98%;
+    border-radius: 10px;
+}
+
+.durable figure img {
+    display: block;
+    width: 50%;
+    margin: 25px auto;
+}
+
+.durable figcaption {
+    text-align: center;
+    padding: 17px;
+}
+
+
+@media (max-width:600px){
+    .top-media{
+        padding: 10px;
+    }
+
+    .top-media > a img{
+        width: 5.5%;
+    }
+    .contact{
+        font-size: 0.9rem;
+    }
+
+    .account{
+        font-size: .8rem;
+    }
+
+    .ellpses > .rounded{
+        font-size: .70rem;
+        white-space: nowrap;
+    }
+
+    /* ========================================== */
+    .nav-links{
+        border: none;
+        padding: 5px;
+        background-color: white;
+    }
+
+    nav ul{
+        z-index: 1;
+        transition:ease-in-out .5s;
+        position: relative;
+        top: 20px;
+        display: block;
+        text-align: center;
+        overflow: hidden;
+        background-color: brown;
+        border-bottom-right-radius: 15px;
+        border-bottom-left-radius: 15px;
+
+    }
+
+    nav ul > li a:link{
+        display: inline-block;
+        color: wheat;
+        margin: 5px 0 0 0;
+        font-size: 1rem;
+        margin-bottom: 5px;
+    }
+
+    nav ul > li a:link:hover{
+        color: white;
+        border-bottom: 1px solid wheat;
+     }
+
+     /* Navigation Buttom */
+
+    .small-links{
+        display: inline-block;
+        margin-right: 12px;
+        height: 1.1rem;
+        transition: ease-in-out 2s;
+    }
+
+    .small-links:hover{
+        cursor: pointer;
+        color: rgb(224, 49, 49);
+    }
+
+    .sect-1-con > h1{
+        font-size: 2rem;
+    }
+
+    .sect-1-con > p{
+        font-size: .7rem;
+    }
+
+    .bottom{
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .box1,.box2,.box3{
+        border-radius: 7px;
+        margin-bottom: 20px;
+        border-bottom: 1px solid black;
+    }
+
+    .sm{
+        display: none;
+    }
+
+    .products{
+        grid-template-columns: 1fr;
+        padding: 7px;
+        row-gap: 9px;
+    }
+
+    .carousel-indicators{
+        top: 98%;
+    }
+
+    .devices{
+        grid-template-columns: 1fr;
+        row-gap: 19px;
+    }
+
+    .about-us{
+        grid-template-columns: 1fr;
+        row-gap: 18px;
+    }
+
+
+   /* ==================================== */
+}
+
+
+@media (min-width:600px) {
+    ul > li a{
+        text-decoration: none;
+        color: rgb(110, 56, 56);
+        transition: ease-in-out .7s;
+    }
+}
