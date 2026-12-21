@@ -12,25 +12,11 @@ function humburger() {
 }
 
 
-let buy = document.querySelector('.buy');
-
-callbuy('mango', 10000);
-
-buy.addEventListener('click',
     
-        function callbuy(a, b) {
-            const phone = '233594916464';
-
-            const msg = 'Hello I like ths ${a} price: ${b} ghc';
-
-            const url = `https://wa.me/${phone}?text=${encodeURIComponent(msg)} `;
-
-            window.open(url, '_blank');
-        }
-)
 
 
-function callbuy(a,b) {
+
+function buynow(a,b) {
     const phone = '233594916464';
 
     const msg = 'Hello I like ths ${a} price: ${b} ghc';
