@@ -12,14 +12,14 @@ function humburger() {
 }
 
 
-let click = document.querySelector('#click');
+// let click = document.querySelector('#click');
 
-click.addEventListener('click',
-        buy('watch', 1000)
-)
+// click.addEventListener('click',
+//         buy('watch', 1000)
+// )
 
 
-function buy(a,b) {
+function callbuy(a,b) {
     const phone = '233594916464';
 
     const msg = 'Hello I like ths ${a} price: ${b} ghc';
