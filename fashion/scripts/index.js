@@ -15,11 +15,7 @@ function humburger() {
 let click = document.querySelector('#click');
 
 click.addEventListener('click',
-    () => {
-
         buy('watch', 1000)
-        
-    }
 )
 
 
