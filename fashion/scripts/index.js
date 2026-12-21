@@ -16,10 +16,12 @@ function humburger() {
 
 
 
-function buynow(a,b) {
+
+function buynow(nam, price) {
     const phone = '233594916464';
 
-    const msg = 'Hello I like ths ${a} price: ${b} ghc';
+    const msg = `Hello I like ths ${nam} price: ${price} ghc`;
+
 
     const url = `https://wa.me/${phone}?text=${encodeURIComponent(msg)} `;
 
